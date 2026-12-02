@@ -45,8 +45,12 @@ namespace POS_IMS_Project
                 return;
             }
 
+            if(clsPeople.IsEmailExists(txtEmail.Text.Trim()))
+            {
 
-
+                MessageBox.Show("Email Already Exists.", "Email Exists", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
 
             Person.FirstName = txtFirstName.Text.Trim();
             Person.LastName = txtLastName.Text.Trim();

@@ -72,7 +72,6 @@ namespace POS_IMS_BusinessLayer
         
             return clsPeople_DataAccess.DeletePerson(PersonID);
         }
-
         public bool Save() {
 
             switch (this.Mode) {
@@ -90,6 +89,11 @@ namespace POS_IMS_BusinessLayer
                     return false;
             }
             return false;
+        }
+        static public bool IsEmailExists(string Email)
+        {
+
+            return clsPeople_DataAccess.IsEmailExists(Email);
         }
     }
 }

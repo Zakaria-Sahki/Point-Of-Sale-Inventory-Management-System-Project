@@ -184,5 +184,37 @@ namespace POS_IMS_DataAccessLayer
             return (RowAffected > 0);
 
         }
+        static public bool IsEmailExists(string Email)
+        {
+            bool IsExists = false;
+            try
+            {
+                using (SqlConnection Connection = new SqlConnection(clsSettingsDataAccess.ConnectionString))
+                {
+                    Connection.Open();
+                    using (SqlCommand Command = new SqlCommand("SP_IsEmailExistWithPerson", Connection))
+                    {
+                        Command.CommandType = CommandType.StoredProcedure;
+                        Command.Parameters.AddWithValue("@Email", Email);
+                        using (SqlDataReader Reader = Command.ExecuteReader())
+                        {
+                            if (Reader.Read())
+                            {
+                                IsExists = Convert.ToBoolean(Reader["IsFound"]);
+                            }
+                            else
+                            {
+                                IsExists = false;
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception Ex)
+            {
+                IsExists = false;
+            }
+            return IsExists;
+        }
     }
 }
