@@ -45,14 +45,14 @@ namespace POS_IMS_Project
                 return;
             }
 
-            if(clsPeople.IsEmailExists(txtEmail.Text.Trim()))
+            if((clsPeople.IsEmailExists(txtEmail.Text.Trim()) && Mode == enMode.Add) || (clsPeople.IsEmailExists(txtEmail.Text.Trim()) && (txtEmail.Text != Person.Email) && Mode == enMode.Update))
             {
 
                 MessageBox.Show("Email Already Exists.", "Email Exists", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            if (clsPeople.IsPhoneExists(txtPhone.Text.Trim()))
+            if ((clsPeople.IsPhoneExists(txtPhone.Text.Trim()) && Mode == enMode.Add) || (clsPeople.IsPhoneExists(txtPhone.Text.Trim()) && (txtPhone.Text != Person.Phone) && Mode == enMode.Update))
             {
 
                 MessageBox.Show("Phone Already Exists.", "Phone Exists", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -66,9 +66,8 @@ namespace POS_IMS_Project
 
             if (Person.Save())
             {
-
-
                 MessageBox.Show("Person Saved Sucessfully", "Save Done", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
+                this.Close();
             }
             else {
 
@@ -180,6 +179,20 @@ namespace POS_IMS_Project
         private void txtPhone_KeyPress(object sender, KeyPressEventArgs e)
         {
             e.Handled = !char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar);
+        }
+
+        private void txtFirstName_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            e.Handled = !char.IsLetter(e.KeyChar)
+                && !char.IsControl(e.KeyChar)
+                && e.KeyChar != ' ';
+        }
+
+        private void txtLastName_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            e.Handled = !char.IsLetter(e.KeyChar)
+                && !char.IsControl(e.KeyChar)
+                && e.KeyChar != ' ';
         }
     }
 }
