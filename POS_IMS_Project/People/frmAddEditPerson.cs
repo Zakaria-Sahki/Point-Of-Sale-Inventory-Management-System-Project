@@ -52,6 +52,13 @@ namespace POS_IMS_Project
                 return;
             }
 
+            if (clsPeople.IsPhoneExists(txtPhone.Text.Trim()))
+            {
+
+                MessageBox.Show("Phone Already Exists.", "Phone Exists", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
             Person.FirstName = txtFirstName.Text.Trim();
             Person.LastName = txtLastName.Text.Trim();
             Person.Email = txtEmail.Text.Trim();

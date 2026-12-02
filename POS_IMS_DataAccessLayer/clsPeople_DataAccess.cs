@@ -216,5 +216,37 @@ namespace POS_IMS_DataAccessLayer
             }
             return IsExists;
         }
+        static public bool IsPhoneExists(string Phone)
+        {
+            bool IsExists = false;
+            try
+            {
+                using (SqlConnection Connection = new SqlConnection(clsSettingsDataAccess.ConnectionString))
+                {
+                    Connection.Open();
+                    using (SqlCommand Command = new SqlCommand("SP_IsPhoneNumberExistWithPerson", Connection))
+                    {
+                        Command.CommandType = CommandType.StoredProcedure;
+                        Command.Parameters.AddWithValue("@Phone", Phone);
+                        using (SqlDataReader Reader = Command.ExecuteReader())
+                        {
+                            if (Reader.Read())
+                            {
+                                IsExists = Convert.ToBoolean(Reader["IsFound"]);
+                            }
+                            else
+                            {
+                                IsExists = false;
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception Ex)
+            {
+                IsExists = false;
+            }
+            return IsExists;
+        }
     }
 }

@@ -95,5 +95,9 @@ namespace POS_IMS_BusinessLayer
 
             return clsPeople_DataAccess.IsEmailExists(Email);
         }
+        static public bool IsPhoneExists(string PhoneNumber)
+        {
+            return clsPeople_DataAccess.IsPhoneExists(PhoneNumber);
+        }
     }
 }
