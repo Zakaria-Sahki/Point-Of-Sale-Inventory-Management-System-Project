@@ -165,6 +165,7 @@ namespace POS_IMS_Project
             {
 
                 MessageBox.Show("Supplier Saved Sucessfully", "Save Done", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
+                this.Close();
             }
             else
             {

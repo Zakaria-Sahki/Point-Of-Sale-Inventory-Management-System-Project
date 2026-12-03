@@ -60,17 +60,18 @@
             // 
             // uctrlFindUser1
             // 
+            this.uctrlFindUser1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.uctrlFindUser1.Location = new System.Drawing.Point(-2, 156);
             this.uctrlFindUser1.Name = "uctrlFindUser1";
-            this.uctrlFindUser1.Size = new System.Drawing.Size(1291, 526);
+            this.uctrlFindUser1.Size = new System.Drawing.Size(1286, 526);
             this.uctrlFindUser1.TabIndex = 1;
             // 
             // frmFindUser
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
-            this.ClientSize = new System.Drawing.Size(1281, 810);
+            this.BackColor = System.Drawing.Color.Gray;
+            this.ClientSize = new System.Drawing.Size(1295, 810);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.uctrlFindUser1);
             this.Controls.Add(this.label1);

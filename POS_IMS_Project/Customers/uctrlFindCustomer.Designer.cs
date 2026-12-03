@@ -30,11 +30,11 @@
         {
             this.components = new System.ComponentModel.Container();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.ctrlCustomerInfo1 = new POS_IMS_Project.ctrlCustomerInfo();
             this.txtSearch = new System.Windows.Forms.TextBox();
             this.btnSearch = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
-            this.ctrlCustomerInfo1 = new POS_IMS_Project.ctrlCustomerInfo();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
@@ -46,13 +46,23 @@
             this.groupBox1.Controls.Add(this.btnSearch);
             this.groupBox1.Controls.Add(this.label1);
             this.groupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F);
-            this.groupBox1.ForeColor = System.Drawing.Color.Black;
+            this.groupBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
             this.groupBox1.Location = new System.Drawing.Point(4, 4);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(1059, 602);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Find Customer";
+            // 
+            // ctrlCustomerInfo1
+            // 
+            this.ctrlCustomerInfo1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(14)))), ((int)(((byte)(165)))), ((int)(((byte)(233)))));
+            this.ctrlCustomerInfo1.ForeColor = System.Drawing.Color.Black;
+            this.ctrlCustomerInfo1.Location = new System.Drawing.Point(7, 125);
+            this.ctrlCustomerInfo1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.ctrlCustomerInfo1.Name = "ctrlCustomerInfo1";
+            this.ctrlCustomerInfo1.Size = new System.Drawing.Size(1044, 467);
+            this.ctrlCustomerInfo1.TabIndex = 9;
             // 
             // txtSearch
             // 
@@ -91,15 +101,6 @@
             // errorProvider1
             // 
             this.errorProvider1.ContainerControl = this;
-            // 
-            // ctrlCustomerInfo1
-            // 
-            this.ctrlCustomerInfo1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(14)))), ((int)(((byte)(165)))), ((int)(((byte)(233)))));
-            this.ctrlCustomerInfo1.Location = new System.Drawing.Point(7, 125);
-            this.ctrlCustomerInfo1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.ctrlCustomerInfo1.Name = "ctrlCustomerInfo1";
-            this.ctrlCustomerInfo1.Size = new System.Drawing.Size(1044, 467);
-            this.ctrlCustomerInfo1.TabIndex = 9;
             // 
             // uctrlFindCustomer
             // 

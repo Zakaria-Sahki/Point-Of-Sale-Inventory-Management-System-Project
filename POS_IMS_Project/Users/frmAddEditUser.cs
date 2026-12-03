@@ -252,6 +252,7 @@ namespace POS_IMS_Project
             {
 
                 MessageBox.Show("User Saved Sucessfully", "Save Done", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
+                this.Close();
             }
             else {
 

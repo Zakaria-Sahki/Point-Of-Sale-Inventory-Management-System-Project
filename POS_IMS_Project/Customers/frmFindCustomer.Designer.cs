@@ -60,6 +60,7 @@
             // 
             // uctrlFindCustomer1
             // 
+            this.uctrlFindCustomer1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.uctrlFindCustomer1.Location = new System.Drawing.Point(15, 128);
             this.uctrlFindCustomer1.Name = "uctrlFindCustomer1";
             this.uctrlFindCustomer1.Size = new System.Drawing.Size(1068, 611);
@@ -69,7 +70,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this.BackColor = System.Drawing.Color.Gray;
             this.ClientSize = new System.Drawing.Size(1095, 859);
             this.Controls.Add(this.uctrlFindCustomer1);
             this.Controls.Add(this.btnClose);

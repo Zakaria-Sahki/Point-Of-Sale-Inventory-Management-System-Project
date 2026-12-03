@@ -48,6 +48,7 @@
             this.groupBox1.Controls.Add(this.cbFilteringType);
             this.groupBox1.Controls.Add(this.label1);
             this.groupBox1.Font = new System.Drawing.Font("Calibri", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
             this.groupBox1.Location = new System.Drawing.Point(3, 3);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(1271, 515);
@@ -69,6 +70,7 @@
             // 
             this.uctrlUserInfo1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(14)))), ((int)(((byte)(165)))), ((int)(((byte)(233)))));
             this.uctrlUserInfo1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.uctrlUserInfo1.ForeColor = System.Drawing.Color.Black;
             this.uctrlUserInfo1.Location = new System.Drawing.Point(29, 139);
             this.uctrlUserInfo1.Margin = new System.Windows.Forms.Padding(4);
             this.uctrlUserInfo1.Name = "uctrlUserInfo1";
