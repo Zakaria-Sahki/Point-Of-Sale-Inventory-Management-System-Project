@@ -95,6 +95,12 @@ namespace POS_IMS_Project
                     uctrlUserInfo1.DisplayingUserInfoByUsername(txtSearch.Text.Trim());
                     break;
             }
+
+            if (uctrlUserInfo1.UserInfo == null) {
+
+                txtSearch.Text = string.Empty;
+                txtSearch.Focus();
+            }
         }
         private void uctrlFindUser_Load(object sender, EventArgs e)
         {

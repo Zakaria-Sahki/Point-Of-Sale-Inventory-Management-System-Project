@@ -18,7 +18,7 @@ namespace POS_IMS_Project
             InitializeComponent();
         }
 
-        private clsUsers UserInfo;
+        public clsUsers UserInfo;
 
         public void DisplayingUserInfoByUserID(int UserID) {
 
